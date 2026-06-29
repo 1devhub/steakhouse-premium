@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEAKHOUSE PREMIUM — Премиальные стейки в Москве</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="/" class="logo">
+                    <span class="logo__icon">🥩</span>
+                    <span class="logo__text">STEAKHOUSE<br><span class="logo__accent">PREMIUM</span></span>
+                </a>
+
+                <nav class="nav">
+                    <a href="#about" class="nav__link">О нас</a>
+                    <a href="#menu" class="nav__link">Меню</a>
+                    <a href="#delivery" class="nav__link">Доставка</a>
+                    <a href="#reservations" class="nav__link">Резерв</a>
+                    <a href="#services" class="nav__link">Услуги</a>
+                    <a href="#contacts" class="nav__link">Контакты</a>
+                </nav>
+
+                <div class="header__actions">
+                    <a href="tel:+74951234567" class="header__phone">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        +7 (495) 123-45-67
+                    </a>
+
+                    <div class="lang-switch">
+                        <a href="index.html" class="lang-switch__item lang-switch__item--active">RU</a>
+                        <a href="en/index.html" class="lang-switch__item">EN</a>
+                    </div>
+
+                    <button class="cart-btn" id="cartBtn">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                        </svg>
+                        <span class="cart-btn__count" id="cartCount">0</span>
+                    </button>
+
+                    <button class="burger" id="burgerBtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="#about" class="mobile-menu__link">О нас</a>
+            <a href="#menu" class="mobile-menu__link">Меню</a>
+            <a href="#delivery" class="mobile-menu__link">Доставка</a>
+            <a href="#reservations" class="mobile-menu__link">Резерв</a>
+            <a href="#services" class="mobile-menu__link">Услуги</a>
+            <a href="#contacts" class="mobile-menu__link">Контакты</a>
+            <div class="mobile-menu__phones">
+                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                <a href="tel:+74951234568">+7 (495) 123-45-68</a>
+            </div>
+            <div class="mobile-menu__lang">
+                <a href="index.html" class="lang-switch__item lang-switch__item--active">RU</a>
+                <a href="en/index.html" class="lang-switch__item">EN</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Hero Slider -->
+    <section class="hero">
+        <div class="slider" id="heroSlider">
+            <div class="slider__track">
+                <div class="slider__slide slider__slide--active" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1558030006-450675393462?w=1920') center/cover;">
+                    <div class="container">
+                        <div class="slider__content">
+                            <span class="slider__label">Акция недели</span>
+                            <h1 class="slider__title">Стейк Рибай <span class="text-accent">-20%</span></h1>
+                            <p class="slider__text">Насладитесь превосходным стейком из мраморной говядины по специальной цене. Только до конца недели!</p>
+                            <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider__slide" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920') center/cover;">
+                    <div class="container">
+                        <div class="slider__content">
+                            <span class="slider__label">Подарочные карты</span>
+                            <h1 class="slider__title">Идеальный подарок <span class="text-accent">для гурмана</span></h1>
+                            <p class="slider__text">Подарите незабываемые впечатления. Подарочные карты номиналом от 5 000 ₽.</p>
+                            <a href="#services" class="btn btn--primary">Узнать больше</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider__slide" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1920') center/cover;">
+                    <div class="container">
+                        <div class="slider__content">
+                            <span class="slider__label">Кулинарная академия</span>
+                            <h1 class="slider__title">Мастер-классы <span class="text-accent">от шефа</span></h1>
+                            <p class="slider__text">Научитесь готовить идеальный стейк вместе с нашими поварами. Запишитесь на ближайший мастер-класс!</p>
+                            <a href="#services" class="btn btn--primary">Расписание</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="slider__btn slider__btn--prev" id="sliderPrev">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="slider__btn slider__btn--next" id="sliderNext">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+            <div class="slider__dots" id="sliderDots">
+                <button class="slider__dot slider__dot--active" data-slide="0"></button>
+                <button class="slider__dot" data-slide="1"></button>
+                <button class="slider__dot" data-slide="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="section bestsellers" id="menu">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Популярные блюда</span>
+                <h2 class="section__title">Бестселлеры</h2>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400" alt="Рибай стейк">
+                        <span class="product-card__badge">Хит</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Стейк Рибай</h3>
+                        <p class="product-card__desc">Классический стейк из мраморной говядины, приготовленный на гриле. Нежный, сочный, с идеальной корочкой.</p>
+                        <div class="product-card__footer">
+                            <span class="product-card__price">2 890 ₽</span>
+                            <button class="btn btn--small btn--primary add-to-cart" data-id="1" data-name="Стейк Рибай" data-price="2890">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400" alt="Филе Мignon">
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Филе Мignon</h3>
+                        <p class="product-card__desc">Самое нежное и постное мясо из центральной части вырезки. Говядина Блэк Ангус, 120 дней зернового откорма.</p>
+                        <div class="product-card__footer">
+                            <span class="product-card__price">3 490 ₽</span>
+                            <button class="btn btn--small btn--primary add-to-cart" data-id="2" data-name="Филе Мignon" data-price="3490">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400" alt="Стейк Нью-Йорк">
+                        <span class="product-card__badge">Новинка</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Стейк Нью-Йорк</h3>
+                        <p class="product-card__desc">Сочный стейк с выраженным мясным вкусом и тонкой полоской жира. Идеальная прожарка medium.</p>
+                        <div class="product-card__footer">
+                            <span class="product-card__price">2 490 ₽</span>
+                            <button class="btn btn--small btn--primary add-to-cart" data-id="3" data-name="Стейк Нью-Йорк" data-price="2490">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=400" alt="Томахавк">
+                        <span class="product-card__badge">Премиум</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Томахавк</h3>
+                        <p class="product-card__desc">Величественный стейк на кости весом до 1.5 кг. Для тех, кто ценит масштаб и вкус настоящего мяса.</p>
+                        <div class="product-card__footer">
+                            <span class="product-card__price">5 990 ₽</span>
+                            <button class="btn btn--small btn--primary add-to-cart" data-id="4" data-name="Томахавк" data-price="5990">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Чизбургер">
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Чизбургер Прайм</h3>
+                        <p class="product-card__desc">Котлета из мраморной говядины с сырами чеддер и моцарелла, соусом карри и маринованными огурцами.</p>
+                        <div class="product-card__footer">
+                            <span class="product-card__price">890 ₽</span>
+                            <button class="btn btn--small btn--primary add-to-cart" data-id="5" data-name="Чизбургер Прайм" data-price="890">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" alt="Салат">
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Салат Гурме</h3>
+                        <p class="product-card__desc">Микс-салат с стейком Нью-Йорк, приготовленными на гриле овощами, свежими травами и острым дрессингом.</p>
+                        <div class="product-card__footer">
+                            <span class="product-card__price">1 150 ₽</span>
+                            <button class="btn btn--small btn--primary add-to-cart" data-id="6" data-name="Салат Гурме" data-price="1150">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+        <div class="about__bg" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1920') center/cover;"></div>
+        <div class="container">
+            <div class="about__content">
+                <span class="section__label">О нашем ресторане</span>
+                <h2 class="section__title section__title--left">Искусство приготовления <span class="text-accent">стейков</span></h2>
+                <p class="about__text">Уже более 15 лет мы радуем гостей превосходными стейками из отборной мраморной говядины. Наши шеф-повара — мастера своего дела, которые знают толк в мясе и готовы предложить вам незабываемые гастрономические впечатления.</p>
+                <p class="about__text">Каждый стейк готовится индивидуально, с учётом ваших пожеланий по степени прожарке. Мы используем только сертифицированное мясо высшего качества и современные методы приготовления.</p>
+                <div class="about__stats">
+                    <div class="about__stat">
+                        <span class="about__stat-number">15+</span>
+                        <span class="about__stat-text">Лет опыта</span>
+                    </div>
+                    <div class="about__stat">
+                        <span class="about__stat-number">50K+</span>
+                        <span class="about__stat-text">Довольных гостей</span>
+                    </div>
+                    <div class="about__stat">
+                        <span class="about__stat-number">100%</span>
+                        <span class="about__stat-text">Качество мяса</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery -->
+    <section class="section delivery" id="delivery">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Доставка по городу</span>
+                <h2 class="section__title">Меню доставки</h2>
+            </div>
+            <div class="delivery__info">
+                <div class="delivery__card">
+                    <div class="delivery__card-icon">🚗</div>
+                    <h3 class="delivery__card-title">Быстрая доставка</h3>
+                    <p class="delivery__card-text">Доставим ваш заказ в течение 60 минут по всей Москве</p>
+                </div>
+                <div class="delivery__card">
+                    <div class="delivery__card-icon">🌡️</div>
+                    <h3 class="delivery__card-title">Горячее всегда</h3>
+                    <p class="delivery__card-text">Специальные термосумки сохраняют температуру блюда</p>
+                </div>
+                <div class="delivery__card">
+                    <div class="delivery__card-icon">💳</div>
+                    <h3 class="delivery__card-title">Удобная оплата</h3>
+                    <p class="delivery__card-text">Наличные, карта или онлайн-оплата на сайте</p>
+                </div>
+            </div>
+            <div class="delivery__menu-preview">
+                <h3 class="delivery__subtitle">Популярные блюда доставки</h3>
+                <div class="delivery__items">
+                    <div class="delivery__item">
+                        <span class="delivery__item-name">Чизбургер Прайм</span>
+                        <span class="delivery__item-dots"></span>
+                        <span class="delivery__item-price">890 ₽</span>
+                    </div>
+                    <div class="delivery__item">
+                        <span class="delivery__item-name">Стейк Рибай 300г</span>
+                        <span class="delivery__item-dots"></span>
+                        <span class="delivery__item-price">2 890 ₽</span>
+                    </div>
+                    <div class="delivery__item">
+                        <span class="delivery__item-name">Салат Гурме</span>
+                        <span class="delivery__item-dots"></span>
+                        <span class="delivery__item-price">1 150 ₽</span>
+                    </div>
+                    <div class="delivery__item">
+                        <span class="delivery__item-name">Картофель фри</span>
+                        <span class="delivery__item-dots"></span>
+                        <span class="delivery__item-price">350 ₽</span>
+                    </div>
+                    <div class="delivery__item">
+                        <span class="delivery__item-name">Томатный суп</span>
+                        <span class="delivery__item-dots"></span>
+                        <span class="delivery__item-price">450 ₽</span>
+                    </div>
+                    <div class="delivery__item">
+                        <span class="delivery__item-name">Тирамису</span>
+                        <span class="delivery__item-dots"></span>
+                        <span class="delivery__item-price">520 ₽</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="section reservation" id="reservations">
+        <div class="container">
+            <div class="reservation__inner">
+                <div class="reservation__info">
+                    <span class="section__label">Забронируйте стол</span>
+                    <h2 class="section__title section__title--left">Резерв стола</h2>
+                    <p class="reservation__text">Забронируйте стол в любом из наших ресторанов. Мы рекомендуем бронировать заранее, особенно в выходные дни.</p>
+                    <div class="reservation__addresses">
+                        <div class="reservation__address">
+                            <strong>Тверская площадь, 1</strong>
+                            <span>Ежедневно: 12:00 — 00:00</span>
+                        </div>
+                        <div class="reservation__address">
+                            <strong>Павелецкая пл. 2, стр. 1</strong>
+                            <span>Ежедневно: 11:00 — 00:00</span>
+                        </div>
+                        <div class="reservation__address">
+                            <strong>Ленинский пр-т, 57</strong>
+                            <span>Ежедневно: 12:00 — 23:00</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="reservation__form" id="reservationForm">
+                    <div class="form-group">
+                        <label class="form-label">Выберите ресторан</label>
+                        <select class="form-select" name="restaurant" required>
+                            <option value="">Выберите адрес</option>
+                            <option value="tverskaya">Тверская площадь, 1</option>
+                            <option value="paveletskaya">Павелецкая пл. 2, стр. 1</option>
+                            <option value="leninskiy">Ленинский пр-т, 57</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Ваше имя</label>
+                        <input type="text" class="form-input" name="name" placeholder="Иван Иванов" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Номер телефона</label>
+                        <input type="tel" class="form-input" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Дата брони</label>
+                        <input type="date" class="form-input" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Количество гостей</label>
+                        <select class="form-select" name="guests" required>
+                            <option value="1">1 гость</option>
+                            <option value="2" selected>2 гостя</option>
+                            <option value="3">3 гостя</option>
+                            <option value="4">4 гостя</option>
+                            <option value="5">5 гостей</option>
+                            <option value="6">6 гостей</option>
+                            <option value="7+">7+ гостей</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Примечание</label>
+                        <textarea class="form-textarea" name="note" placeholder="Особые пожелания..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">Забронировать</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Дополнительные возможности</span>
+                <h2 class="section__title">Наши услуги</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-card__icon">🏆</div>
+                    <h3 class="service-card__title">Клуб лояльности</h3>
+                    <p class="service-card__text">Получайте баллы за каждый визит и используйте их как скидки. Присоединяйтесь к клубу лучших ценителей!</p>
+                    <a href="#" class="btn btn--outline">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🎉</div>
+                    <h3 class="service-card__title">Кейтеринг</h3>
+                    <p class="service-card__text">Организуем выездное обслуживание для вашего мероприятия. Высокий уровень гастрономии и сервиса.</p>
+                    <a href="#" class="btn btn--outline">Заказать</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">👨‍🍳</div>
+                    <h3 class="service-card__title">Кулинарная академия</h3>
+                    <p class="service-card__text">Мастер-классы от наших шеф-поваров. Научитесь готовить идеальный стейк!</p>
+                    <a href="#" class="btn btn--outline">Расписание</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">🎁</div>
+                    <h3 class="service-card__title">Подарочные карты</h3>
+                    <p class="service-card__text">Идеальный подарок для гурмана. Подарочные карты номиналом от 5 000 ₽.</p>
+                    <a href="#" class="btn btn--outline">Купить</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section contacts" id="contacts">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Как нас найти</span>
+                <h2 class="section__title">Адреса ресторанов</h2>
+            </div>
+            <div class="contacts__grid">
+                <div class="contacts__map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.123456789!2d37.6044!3d55.7628!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ1JzQ2LjAiTiAzN8KwMzYnMTUuOCJF!5e0!3m2!1sru!2sru!4v1234567890" width="100%" height="400" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="contacts__list">
+                    <div class="contacts__item">
+                        <h3 class="contacts__item-title">Тверская площадь, 1</h3>
+                        <p class="contacts__item-time">Ежедневно: 12:00 — 00:00</p>
+                        <a href="tel:+74951234567" class="contacts__item-phone">+7 (495) 123-45-67</a>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__item-title">Павелецкая пл. 2, стр. 1</h3>
+                        <p class="contacts__item-time">Ежедневно: 11:00 — 00:00</p>
+                        <a href="tel:+74951234568" class="contacts__item-phone">+7 (495) 123-45-68</a>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__item-title">Ленинский пр-т, 57</h3>
+                        <p class="contacts__item-time">Ежедневно: 12:00 — 23:00</p>
+                        <a href="tel:+74951234569" class="contacts__item-phone">+7 (495) 123-45-69</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <a href="/" class="logo">
+                        <span class="logo__icon">🥩</span>
+                        <span class="logo__text">STEAKHOUSE<br><span class="logo__accent">PREMIUM</span></span>
+                    </a>
+                    <p class="footer__tagline">Искусство приготовления стейков с 2010 года</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="VK">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.391 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4.03 8.57 4.03 8.096c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.253-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__nav">
+                    <h4 class="footer__nav-title">Навигация</h4>
+                    <a href="#about" class="footer__nav-link">О нас</a>
+                    <a href="#menu" class="footer__nav-link">Меню</a>
+                    <a href="#delivery" class="footer__nav-link">Доставка</a>
+                    <a href="#reservations" class="footer__nav-link">Резерв</a>
+                    <a href="#services" class="footer__nav-link">Услуги</a>
+                </div>
+
+                <div class="footer__nav">
+                    <h4 class="footer__nav-title">Услуги</h4>
+                    <a href="#" class="footer__nav-link">Клуб лояльности</a>
+                    <a href="#" class="footer__nav-link">Кейтеринг</a>
+                    <a href="#" class="footer__nav-link">Кулинарная академия</a>
+                    <a href="#" class="footer__nav-link">Подарочные карты</a>
+                    <a href="#" class="footer__nav-link">Вакансии</a>
+                </div>
+
+                <div class="footer__contact">
+                    <h4 class="footer__nav-title">Контакты</h4>
+                    <a href="tel:+74951234567" class="footer__contact-phone">+7 (495) 123-45-67</a>
+                    <a href="tel:+74951234568" class="footer__contact-phone">+7 (495) 123-45-68</a>
+                    <a href="mailto:info@steakhouse-premium.ru" class="footer__contact-email">info@steakhouse-premium.ru</a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">&copy; 2024 Steakhouse Premium. Все права защищены.</p>
+                <div class="footer__legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Правила посещения ресторана</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal__overlay" id="cartOverlay"></div>
+        <div class="modal__content modal__content--cart">
+            <button class="modal__close" id="cartClose">&times;</button>
+            <h2 class="modal__title">Ваша корзина</h2>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-total" id="cartTotal" style="display: none;">
+                <span class="cart-total__label">Итого:</span>
+                <span class="cart-total__value" id="cartTotalValue">0 ₽</span>
+            </div>
+            <button class="btn btn--primary btn--full" id="checkoutBtn" style="display: none;">Оформить заказ</button>
+        </div>
+    </div>
+
+    <!-- Customization Modal -->
+    <div class="modal" id="customizeModal">
+        <div class="modal__overlay" id="customizeOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="customizeClose">&times;</button>
+            <h2 class="modal__title" id="customizeTitle">Настройте您的 стейк</h2>
+            <form class="customize-form" id="customizeForm">
+                <div class="form-group">
+                    <label class="form-label">Степень прожарки</label>
+                    <select class="form-select" name="doneness" required>
+                        <option value="rare">Rare (с кровью)</option>
+                        <option value="medium-rare">Medium Rare</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="medium-well">Medium Well</option>
+                        <option value="well-done">Well Done</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Гарнир</label>
+                    <select class="form-select" name="side" required>
+                        <option value="none">Без гарнира (+0 ₽)</option>
+                        <option value="fries">Картофель фри (+150 ₽)</option>
+                        <option value="mashed">Картофельное пюре (+150 ₽)</option>
+                        <option value="vegetables">Овощи на гриле (+200 ₽)</option>
+                        <option value="salad">Салат (+180 ₽)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Соус</label>
+                    <select class="form-select" name="sauce" required>
+                        <option value="none">Без соуса (+0 ₽)</option>
+                        <option value="bbq">BBQ (+100 ₽)</option>
+                        <option value="pepper">Перечный (+100 ₽)</option>
+                        <option value="garlic">Чесночный (+80 ₽)</option>
+                        <option value="mustard">Горчичный (+80 ₽)</option>
+                    </select>
+                </div>
+                <input type="hidden" name="itemId" id="customizeItemId">
+                <input type="hidden" name="itemName" id="customizeItemName">
+                <input type="hidden" name="itemPrice" id="customizeItemPrice">
+                <button type="submit" class="btn btn--primary btn--full">Добавить в корзину</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Reservation Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal__overlay" id="successOverlay"></div>
+        <div class="modal__content modal__content--success">
+            <button class="modal__close" id="successClose">&times;</button>
+            <div class="success-icon">✓</div>
+            <h2 class="modal__title">Стол забронирован!</h2>
+            <p class="success-text">Мы свяжемся с вами в ближайшее время для подтверждения бронирования.</p>
+            <button class="btn btn--primary" id="successOk">Отлично!</button>
+        </div>
+    </div>
+
+    <!-- Callback Modal -->
+    <div class="modal" id="callbackModal">
+        <div class="modal__overlay" id="callbackOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="callbackClose">&times;</button>
+            <h2 class="modal__title">Обратный звонок</h2>
+            <form class="callback-form" id="callbackForm">
+                <div class="form-group">
+                    <label class="form-label">Ваше имя</label>
+                    <input type="text" class="form-input" name="name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Номер телефона</label>
+                    <input type="tel" class="form-input" name="phone" placeholder="+7 (___) ___-__-__" required>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full">Позвоните мне</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
